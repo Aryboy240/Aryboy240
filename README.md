@@ -22,9 +22,9 @@ Junior Software Developer at **MASS**, part of the EWOS (Electronic Warfare Oper
 
 I enjoy building systems end-to-end, from frontend through to backend, infrastructure and deployment. As lead full-stack developer for an **8-person agile team**, I designed the backend architecture and REST APIs for a Laravel e-commerce platform that achieved the highest evaluation score across all teams. For my final year project I built a video-sharing platform using React, Node.js and Firestore, deployed with Docker and Google Cloud Run.
 
-Outside of work, I run a self-hosted home server using Docker, Nginx and Cloudflare, where I build automation workflows in n8n, including AI-powered agents that interact with APIs across email, calendar and messaging platforms, and experiment with local LLMs via Ollama.
+Outside of work, I run a self-hosted home server using Docker, Nginx and Cloudflare, where I build automation workflows in n8n, including AI-powered agents that interact with APIs across email, calendar and messaging platforms, and experiment with local LLMs via Ollama. Recent open-source projects include **Market Movers**, which tracks big share moves and market-moving news across the S&P 500, Nasdaq-100 and FTSE 100 and uses a local LLM to explain each one, and **UK House Hunt**, which searches Rightmove, OnTheMarket and Zoopla for new listings and checks each one against Environment Agency flood data.
 
-I bring this systems-thinking approach to MASS, working on software that genuinely matters.
+I bring this systems-thinking approach to my work at MASS, building software that genuinely matters.
 
 Most recently I've been exploring **agentic AI development** — using Claude Code to build a real production-grade domiciliary optician management system from scratch, directing architecture decisions and collaborating with AI rather than just prompting it.
 
