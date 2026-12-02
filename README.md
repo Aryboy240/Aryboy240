@@ -18,7 +18,7 @@ Junior Software Developer at MASS · Computer Science graduate, Aston University
 
 ## 🙋 About me
 
-Junior Software Developer at **MASS**, part of the EWOS (Electronic Warfare Operational Support) team, since July 2026. Computer Science graduate from **Aston University** (2026).
+Junior Software Developer at **MASS** since July 2026. Computer Science graduate from **Aston University** (2026).
 
 I enjoy building systems end-to-end, from frontend through to backend, infrastructure and deployment. As lead full-stack developer for an **8-person agile team**, I designed the backend architecture and REST APIs for a Laravel e-commerce platform that achieved the highest evaluation score across all teams. For my final year project I built a video-sharing platform using React, Node.js and Firestore, deployed with Docker and Google Cloud Run.
 
