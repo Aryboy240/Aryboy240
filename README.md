@@ -4,22 +4,27 @@
 
 **Full-stack developer & hobbyist builder** - I like making things that actually work.
 From e-commerce platforms to AI assistants running on my own server, I build across the whole stack and ship to production.
-Currently a final year CS student, but I've been writing real code for real projects for a while now.
+Junior Software Developer at MASS · Computer Science graduate, Aston University (2026).
 
-![CS student](https://img.shields.io/badge/🎓_Final_Year_CS-0F6E56?style=for-the-badge&logoColor=white)
+![MASS](https://img.shields.io/badge/💼_Junior_Dev_@_MASS-0F6E56?style=for-the-badge&logoColor=white)
+![CS graduate](https://img.shields.io/badge/🎓_CS_Graduate-638822?style=for-the-badge&logoColor=white)
 ![Full-stack](https://img.shields.io/badge/⚡_Full--Stack-3C3489?style=for-the-badge&logoColor=white)
 ![AI automation](https://img.shields.io/badge/🤖_AI_Automation-BA7517?style=for-the-badge&logoColor=white)
 ![Self-hosted](https://img.shields.io/badge/🐳_Self--Hosted_Infra-185FA5?style=for-the-badge&logoColor=white)
 ![Agentic AI](https://img.shields.io/badge/🧠_Agentic_AI_Dev-993C1D?style=for-the-badge&logoColor=white)
-![Open to work](https://img.shields.io/badge/🌍_Open_To_Work-638822?style=for-the-badge&logoColor=white)
-
 </div>
 
 ---
 
 ## 🙋 About me
 
-I'm a full-stack developer who genuinely enjoys the craft, from pixel-perfect UIs to container orchestration and everything in between. I led an **8-person agile team** to deliver a production e-commerce platform. When I'm not doing coursework, I'm building AI workflows, self-hosting my own cloud, and automating things that shouldn't need to be done manually. I run everything from my own server — Plex, Nextcloud, n8n, a Minecraft server, because why not?
+Junior Software Developer at **MASS**, part of the EWOS (Electronic Warfare Operational Support) team, since July 2026. Computer Science graduate from **Aston University** (2026).
+
+I enjoy building systems end-to-end, from frontend through to backend, infrastructure and deployment. As lead full-stack developer for an **8-person agile team**, I designed the backend architecture and REST APIs for a Laravel e-commerce platform that achieved the highest evaluation score across all teams. For my final year project I built a video-sharing platform using React, Node.js and Firestore, deployed with Docker and Google Cloud Run.
+
+Outside of work, I run a self-hosted home server using Docker, Nginx and Cloudflare, where I build automation workflows in n8n, including AI-powered agents that interact with APIs across email, calendar and messaging platforms, and experiment with local LLMs via Ollama.
+
+I bring this systems-thinking approach to MASS, working on software that genuinely matters.
 
 Most recently I've been exploring **agentic AI development** — using Claude Code to build a real production-grade domiciliary optician management system from scratch, directing architecture decisions and collaborating with AI rather than just prompting it.
 
@@ -110,4 +115,4 @@ Most recently I've been exploring **agentic AI development** — using Claude Co
 
 ---
 
-<div align="center"><i>always building · always learning · open to opportunities</i></div>
+<div align="center"><i>always building · always learning</i></div>
