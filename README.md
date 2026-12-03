@@ -26,8 +26,6 @@ Outside of work, I run a self-hosted home server using Docker, Nginx and Cloudfl
 
 I bring this systems-thinking approach to my work at MASS, building software that genuinely matters.
 
-Most recently I've been exploring **agentic AI development** — using Claude Code to build a real production-grade domiciliary optician management system from scratch, directing architecture decisions and collaborating with AI rather than just prompting it.
-
 ---
 
 ## 🛠️ Tech stack
